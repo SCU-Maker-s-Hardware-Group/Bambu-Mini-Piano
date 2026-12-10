@@ -1,0 +1,24 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# ---- 用户配置（含打印机访问码，绝对不要提交）----
+config.json
+
+# ---- 自检 / 运行产生的临时文件 ----
+.selftest_tmp/
+*.gcode
+*.log
+*.wav
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

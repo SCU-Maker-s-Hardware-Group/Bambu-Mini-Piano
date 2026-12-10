@@ -1,0 +1,19 @@
+# Bambu Mini Piano 依赖
+#
+# 本项目**只用 Python 标准库**，不需要 pip install 任何东西。
+# 本文件保留只是为了说明"哪些是可选项"，方便想扩展的人。
+#
+# 已验证环境：Python 3.9+（在 3.13 + Windows 11 上测试）
+
+# ---- 必装：无 ----
+# MQTT over TLS 用标准库 socket + ssl + struct 手写（见 mqtt.py），
+# 不需要 paho-mqtt；配置存 JSON，不需要 PyYAML。
+
+# ---- 可选：跨平台即时按键输入 ----
+# Windows 用自带的 msvcrt / Win32 API，不用装；
+# macOS / Linux 想获得即时响应（而不是按回车），装这个：
+# readchar>=4.0
+
+# ---- 可选：没有 winsound 的平台做电脑端试听 ----
+# Windows 用自带 winsound；其它平台装 numpy 合成正弦波试听：
+# numpy>=1.24
